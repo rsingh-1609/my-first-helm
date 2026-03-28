@@ -1,0 +1,21 @@
+replicaCount: 2
+
+image:
+  repository: nginx
+  tag: latest
+
+service:
+  type: NodePort
+  port: 80
+
+ingress:
+  enabled: false
+
+serviceAccount:
+  create: false
+
+autoscaling:
+  enabled: false
+
+httpRoute:
+  enabled: false
